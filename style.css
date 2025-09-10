@@ -115,7 +115,7 @@ section {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 40px;
+  gap: 30px;
 }
 .home-text {
   flex: 1 1 400px;
@@ -125,12 +125,10 @@ section {
   font-size: 3rem;
   color: #64ffda;
 }
-.home-text h3{
-  font-size: 1.5rem;
-}
-.home-text h3 {
+
+.home-text h3,h4 {
   font-size: 1.2rem;
-  margin: 10px 0;
+  margin: 9px 0;
 }
 .typing {
   color: #64ffda;
@@ -241,7 +239,7 @@ p{
 .edu-card:hover {
   
   transform: translateY(-8px);
-  box-shadow: 0 0 15px #64ffda55;
+  box-shadow: 0 0 20px #64ffda;
 
 }
 
@@ -313,7 +311,7 @@ p{
 }
 .skill:hover {
   transform: translateY(-8px);
-  box-shadow: 0 0 15px #64ffda55;
+  box-shadow: 0 0 20px #64ffda;
 }
 .skill-bar{
   background: #233554;
@@ -546,7 +544,7 @@ p{
   margin-left: 10px;
 }
 
-.theme-toggle:hover {
+.theme-toggle:active {
   background: #ffcc00;
   color: #222;
 }
