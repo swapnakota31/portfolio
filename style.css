@@ -109,9 +109,7 @@ section {
 }
 
 /* Home Section */
-#home {
-  background: #112240;
-}
+
 .home-content {
   display: flex;
   flex-wrap: wrap;
@@ -182,10 +180,16 @@ p{
   width: 320px;
   height: 320px;
   border-radius: 40%;
-  background: radial-gradient(circle, #68f8d7, transparent);
+    background: #52e0c4;
+  box-shadow: 0 0 20px #18a785;
+
+  
   animation: glow 4s infinite alternate;
   z-index: 1;
+    background: #52e0c4;
+  box-shadow: 0 0 20px #64ffda;
 }
+
 @keyframes glow {
   from { transform: scale(0.95); opacity: 0.7; }
   to { transform: scale(1.05); opacity: 1; }
@@ -501,4 +505,72 @@ p{
 }
 .small{
   font-size: 0.9rem;
+}
+/* ===== Footer Section ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #173664;
+  
+  color: #fff;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.footer .back-to-top {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+/* Toggle Button */
+.theme-toggle {
+  background: transparent;
+  border: 2px solid #ffcc00;
+  color: #ffcc00;
+  font-size: 9px;
+  padding: 6px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 10px;
+}
+
+.theme-toggle:hover {
+  background: #ffcc00;
+  color: #222;
+}
+/* Your existing dark theme stays as default */
+
+/* Light Mode (when 'light' class is added to body) */
+body.light {
+  background: #fff !important;
+  color: #111 !important;
+}
+
+body.light header,
+body.light footer {
+  background: #f9f9f9 !important;
+  color: #111 !important;
+}
+
+body.light a {
+  color: #007bff !important;
+}
+
+body.light .card,
+body.light .section {
+  background: #fff !important;
+  color: #111 !important;
+  border: 1px solid #ddd;
 }

@@ -91,3 +91,17 @@ window.addEventListener("click", (e) => {
     lightbox.style.display = "none";
   }
 });
+
+  
+  const toggleBtn = document.getElementById("theme-toggle");
+
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("light");
+
+    // Change icon depending on theme
+    if (document.body.classList.contains("light")) {
+      toggleBtn.textContent = "☀"; // Light mode
+    } else {
+      toggleBtn.textContent = "🌙"; // Dark mode
+    }
+  });
